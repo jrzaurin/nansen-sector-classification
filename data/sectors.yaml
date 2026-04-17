@@ -1,0 +1,58 @@
+---
+Artificial Intelligence: Artificial intelligence, a powerful technology with applications across various industries, including crypto. This narrative focuses
+    on AI-powered projects and platforms, often aiming to improve efficiency and user experience.
+BRC20s/Bitcoin Ecosystem: Projects that focus on a token standard built on the Bitcoin blockchain, enabling the creation of new tokens and functionalities.
+    BRC20 tokens are seen as an alternative to Ethereum's ERC-20 standard, potentially impacting the Bitcoin ecosystem through new applications and use
+    cases.
+Scaling & Connectivity: Tokens linked to scaling are protocols that aim to increase transaction speed (faster finality), and throughput (high transactions
+    per second), without sacrificing decentralization or security. Scaling protocols typically includes Layer 2s. Tokens linked to connectivity are protocols
+    facilitating data and value exchange between different blockchain networks. Connectivity projects typically include crosschain bridges.
+Crypto Payments: Projects that facilitate the use of cryptocurrencies for everyday transactions and payments. Crypto payment solutions aim to make digital
+    currencies more accessible and practical for both merchants and consumers.
+Data source and Oracle: Oracle projects aim to bridge the gap between on-chain and off-chain data, enabling more complex and useful smart contract functionalities.
+DeFi Lending (Money Markets): DeFi lending projects aim to democratize financial services by providing alternative methods for users to access credit, earn
+    interest, and manage their assets.
+DePIN: Projects that utilize blockchain technology to manage and control physical infrastructure assets, such as solar farms, energy grids, and data centers.
+    DePin projects aim to enhance efficiency, transparency, and community ownership of physical infrastructure. Decentralized Physical Infrastructure Networks,
+    projects that utilize blockchain technology to manage and control physical infrastructure assets, like solar farms, energy grids, and data centers.
+    This narrative explores the intersection of blockchain and physical infrastructure, seeking to enhance efficiency, transparency, and community ownership.
+Decentralised Exchanges: Platforms that enable trading of cryptocurrencies without the need for CEXs.
+GambleFi: Platforms that enable decentralized gambling and prediction markets. These projects aim to offer transparent, fair, and decentralized alternatives
+    to traditional gambling and betting platforms.
+GameFi: Projects at the intersection of gaming and blockchain technology, where NFTs are used to represent in-game assets, characters, and other digital
+    items.
+Memecoins: This narrative involves projects built around internet humor and cultural references, often gaining traction through virality and social media
+    buzz.
+Metaverse: A persistent, immersive, and shared digital world that utilizes blockchain technology to facilitate ownership, governance, and interactions.
+    This narrative focuses on projects creating immersive virtual experiences, virtual economies, and decentralized social environments.
+NFTFi: Projects that represents the intersection of NFTs and decentralized finance, where NFT projects integrate DeFi functionalities. NFT-Fi projects enable
+    users to leverage their NFTs for financial activities like lending, borrowing, and earning yield.
+NFTs: NFTs are blockchain-based digital records of ownership and authenticity associated with unique pieces of media or assets. This narrative focuses on
+    projects that leverage NFTs for art, collectibles, gaming, and more, emphasizing the uniqueness and ownership of digital items.
+Perps, Options and Derivatives: This narrative involves financial instruments like perpetual contracts, options, and other derivatives built on blockchain
+    technology.
+RWAs: This narrative involves the tokenization of tangible assets like real estate, commodities, and securities on blockchain platforms. This also includes
+    platform that are bridging the gap between Tradfi and Defi like Goldfinch.
+Restaking: Protocols that take staked assets to engage in further staking activities across different blockchain protocols to enhance yield opportunity
+    and network security.
+Social Fi: Social media platforms built on blockchain technology that aim to give users more control over their data, privacy, and interactions. DeSoc projects
+    offer alternative social media experiences with greater user empowerment and decentralization.
+Stablecoin: Stablecoins are a type of cryptocurrency that seeks to maintain a stable value by pegging their market value to an external reference. This
+    reference could be a fiat currency like the U.S. dollar, a commodity such as gold, or another financial instrument. The primary goal of stablecoins
+    is to provide an alternative to the high volatility of popular cryptocurrencies like Bitcoin (BTC), which can make these digital assets less suitable
+    for common transactions. Stablecoins DO NOT include the protocol governance token, only tokens which are actually stablecoins.
+Stablecoin Issuers: Tokens associated with protocols that issue, manage or govern stablecoins. They are distinct from the stablecoins themselves and typically
+    have functions such as voting on risk parameters, adjusting stability mechanisms, or participating in the protocol's economic incentives.
+Yield Farming Protocols: Tokens linked to protocols specifically designed for yield optimization, aggregation, or automation. These protocols typically
+    offer advanced strategies for maximizing returns across various DeFi platforms. Note that the protocol can have several yield bearing tokens and this
+    category is only for the token of the protocol itself. These tokens are often used to participate in governance, receive protocol fees, or stake in
+    the protocol to earn rewards.
+Yield Bearing: Tokens that represent claim on the yield or interest generated by an underlying asset. The underlying yield may come from lending, providing
+    liquidity, writing options, etc. and, despite being continuously accumulated by the strategy, remains represented by the tokens that the user initially
+    received when depositing into the strategy.
+LRTs: Liquid Restaking Tokens (LRTs) repurpose staked ether to support external systems like rollups and oracles, providing an economic security layer.
+    LRTs act as a safety buffer for Ethereum, simplify the staking process, and manage risk more effectively. They offer higher yields and gas efficiency,
+    positioning themselves as a significant advancement in Ethereum’s staking ecosystem. LRTs DO NOT include the protocol governance token.
+LSTs: A liquid staking token (LSTs) is a token that represents the staked amount of a cryptocurrency on a Proof-of-Stake (PoS) blockchain. Liquid staking
+    tokens allow people to participate in staking, while maintaining the ability to buy, sell, or trade the token, which gives more flexibility and liquidity.
+    LSTs DO NOT include the protocol governance token.

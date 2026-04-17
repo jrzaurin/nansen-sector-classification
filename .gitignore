@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# Artifacts produced at runtime
+artifacts/few_shot_examples.json
+artifacts/test_predictions.json
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp

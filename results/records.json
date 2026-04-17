@@ -1,0 +1,391 @@
+[
+  {
+    "token_id": 37,
+    "true_sectors": [
+      "DeFi Lending (Money Markets)",
+      "Yield Farming Protocols",
+      "Yield Bearing"
+    ],
+    "pred_sectors": [
+      "DeFi Lending (Money Markets)",
+      "Yield Farming Protocols"
+    ]
+  },
+  {
+    "token_id": 102,
+    "true_sectors": [
+      "Yield Bearing",
+      "LSTs",
+      "Scaling & Connectivity",
+      "DeFi Lending (Money Markets)"
+    ],
+    "pred_sectors": [
+      "LSTs",
+      "DeFi Lending (Money Markets)",
+      "Yield Bearing"
+    ]
+  },
+  {
+    "token_id": 414,
+    "true_sectors": [
+      "Restaking"
+    ],
+    "pred_sectors": [
+      "Restaking",
+      "LSTs",
+      "Decentralised Exchanges"
+    ]
+  },
+  {
+    "token_id": 100,
+    "true_sectors": [
+      "Decentralised Exchanges",
+      "Perps, Options and Derivatives"
+    ],
+    "pred_sectors": [
+      "Perps, Options and Derivatives",
+      "Decentralised Exchanges",
+      "Yield Farming Protocols",
+      "Yield Bearing"
+    ]
+  },
+  {
+    "token_id": 379,
+    "true_sectors": [
+      "GambleFi"
+    ],
+    "pred_sectors": [
+      "GameFi",
+      "NFTFi",
+      "Social Fi"
+    ]
+  },
+  {
+    "token_id": 403,
+    "true_sectors": [
+      "Memecoins"
+    ],
+    "pred_sectors": [
+      "Memecoins"
+    ]
+  },
+  {
+    "token_id": 295,
+    "true_sectors": [
+      "Decentralised Exchanges"
+    ],
+    "pred_sectors": [
+      "Decentralised Exchanges",
+      "DeFi Lending (Money Markets)",
+      "Stablecoin Issuers"
+    ]
+  },
+  {
+    "token_id": 392,
+    "true_sectors": [
+      "Memecoins"
+    ],
+    "pred_sectors": [
+      "Artificial Intelligence",
+      "Memecoins",
+      "Metaverse"
+    ]
+  },
+  {
+    "token_id": 421,
+    "true_sectors": [
+      "Stablecoin"
+    ],
+    "pred_sectors": [
+      "Stablecoin",
+      "Scaling & Connectivity",
+      "DeFi Lending (Money Markets)"
+    ]
+  },
+  {
+    "token_id": 156,
+    "true_sectors": [
+      "Decentralised Exchanges",
+      "Perps, Options and Derivatives",
+      "Yield Farming Protocols"
+    ],
+    "pred_sectors": [
+      "Perps, Options and Derivatives",
+      "Decentralised Exchanges",
+      "DeFi Lending (Money Markets)",
+      "Scaling & Connectivity",
+      "Social Fi",
+      "Yield Farming Protocols"
+    ]
+  },
+  {
+    "token_id": 247,
+    "true_sectors": [
+      "NFTs"
+    ],
+    "pred_sectors": [
+      "NFTs",
+      "DeFi Lending (Money Markets)",
+      "LSTs",
+      "Restaking"
+    ]
+  },
+  {
+    "token_id": 180,
+    "true_sectors": [
+      "Scaling & Connectivity",
+      "DeFi Lending (Money Markets)"
+    ],
+    "pred_sectors": [
+      "Scaling & Connectivity"
+    ]
+  },
+  {
+    "token_id": 357,
+    "true_sectors": [
+      "Memecoins"
+    ],
+    "pred_sectors": [
+      "Memecoins",
+      "Decentralised Exchanges",
+      "Yield Farming Protocols"
+    ]
+  },
+  {
+    "token_id": 45,
+    "true_sectors": [
+      "Stablecoin"
+    ],
+    "pred_sectors": [
+      "Stablecoin",
+      "Stablecoin Issuers",
+      "DeFi Lending (Money Markets)"
+    ]
+  },
+  {
+    "token_id": 75,
+    "true_sectors": [
+      "DeFi Lending (Money Markets)",
+      "NFTFi",
+      "NFTs"
+    ],
+    "pred_sectors": [
+      "Memecoins",
+      "NFTFi",
+      "DeFi Lending (Money Markets)",
+      "NFTs"
+    ]
+  },
+  {
+    "token_id": 243,
+    "true_sectors": [
+      "Stablecoin"
+    ],
+    "pred_sectors": [
+      "Stablecoin",
+      "Stablecoin Issuers",
+      "Crypto Payments"
+    ]
+  },
+  {
+    "token_id": 189,
+    "true_sectors": [
+      "Yield Bearing",
+      "LRTs",
+      "LSTs"
+    ],
+    "pred_sectors": [
+      "LSTs",
+      "Restaking",
+      "DeFi Lending (Money Markets)"
+    ]
+  },
+  {
+    "token_id": 182,
+    "true_sectors": [
+      "Memecoins"
+    ],
+    "pred_sectors": [
+      "Memecoins",
+      "NFTs"
+    ]
+  },
+  {
+    "token_id": 90,
+    "true_sectors": [
+      "GameFi",
+      "Crypto Payments",
+      "Metaverse"
+    ],
+    "pred_sectors": [
+      "GameFi",
+      "Social Fi",
+      "Metaverse"
+    ]
+  },
+  {
+    "token_id": 38,
+    "true_sectors": [
+      "GambleFi",
+      "GameFi"
+    ],
+    "pred_sectors": [
+      "GambleFi"
+    ]
+  },
+  {
+    "token_id": 338,
+    "true_sectors": [
+      "Stablecoin"
+    ],
+    "pred_sectors": [
+      "Stablecoin",
+      "Stablecoin Issuers",
+      "Crypto Payments"
+    ]
+  },
+  {
+    "token_id": 138,
+    "true_sectors": [
+      "Stablecoin"
+    ],
+    "pred_sectors": [
+      "Stablecoin",
+      "Stablecoin Issuers",
+      "DeFi Lending (Money Markets)"
+    ]
+  },
+  {
+    "token_id": 40,
+    "true_sectors": [
+      "LSTs",
+      "Yield Bearing"
+    ],
+    "pred_sectors": [
+      "LSTs",
+      "Yield Bearing",
+      "DeFi Lending (Money Markets)"
+    ]
+  },
+  {
+    "token_id": 457,
+    "true_sectors": [
+      "Crypto Payments",
+      "GameFi"
+    ],
+    "pred_sectors": [
+      "GameFi",
+      "NFTFi",
+      "Crypto Payments"
+    ]
+  },
+  {
+    "token_id": 10,
+    "true_sectors": [
+      "NFTs"
+    ],
+    "pred_sectors": [
+      "NFTs",
+      "Social Fi"
+    ]
+  },
+  {
+    "token_id": 419,
+    "true_sectors": [
+      "DePIN",
+      "RWAs"
+    ],
+    "pred_sectors": [
+      "RWAs",
+      "Crypto Payments"
+    ]
+  },
+  {
+    "token_id": 155,
+    "true_sectors": [
+      "Artificial Intelligence"
+    ],
+    "pred_sectors": [
+      "Artificial Intelligence",
+      "DePIN",
+      "NFTFi"
+    ]
+  },
+  {
+    "token_id": 347,
+    "true_sectors": [
+      "DeFi Lending (Money Markets)"
+    ],
+    "pred_sectors": [
+      "DeFi Lending (Money Markets)",
+      "Yield Farming Protocols",
+      "Decentralised Exchanges"
+    ]
+  },
+  {
+    "token_id": 249,
+    "true_sectors": [
+      "GambleFi"
+    ],
+    "pred_sectors": [
+      "GambleFi",
+      "Decentralised Exchanges"
+    ]
+  },
+  {
+    "token_id": 108,
+    "true_sectors": [
+      "BRC20s/Bitcoin Ecosystem"
+    ],
+    "pred_sectors": [
+      "BRC20s/Bitcoin Ecosystem",
+      "DeFi Lending (Money Markets)",
+      "Yield Farming Protocols",
+      "Scaling & Connectivity"
+    ]
+  },
+  {
+    "token_id": 32,
+    "true_sectors": [
+      "GameFi",
+      "Social Fi",
+      "Artificial Intelligence",
+      "Scaling & Connectivity",
+      "Decentralised Exchanges"
+    ],
+    "pred_sectors": [
+      "GameFi",
+      "Decentralised Exchanges",
+      "Social Fi",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "token_id": 352,
+    "true_sectors": [
+      "Memecoins"
+    ],
+    "pred_sectors": [
+      "DeFi Lending (Money Markets)",
+      "Social Fi"
+    ]
+  },
+  {
+    "token_id": 465,
+    "true_sectors": [
+      "Memecoins"
+    ],
+    "pred_sectors": [
+      "Memecoins"
+    ]
+  },
+  {
+    "token_id": 305,
+    "true_sectors": [
+      "Memecoins"
+    ],
+    "pred_sectors": [
+      "Memecoins"
+    ]
+  }
+]

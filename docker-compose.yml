@@ -1,0 +1,45 @@
+services:
+
+  # ── Offline evaluation (one-shot, exits when done) ──────────────────────
+  # Runs the full offline pipeline:
+  #   • splits data, samples few-shot examples
+  #   • classifies the test set with the LLM
+  #   • prints macro F1 + classification report
+  #   • writes artifacts/few_shot_examples.json and artifacts/test_predictions.json
+  #
+  # Usage:
+  #   docker compose run --rm evaluate
+  #   docker compose run --rm evaluate --model gpt-4o --n-workers 10
+  #   docker compose run --rm evaluate --no-few-shot   # zero-shot ablation
+  evaluate:
+    build: .
+    command: ["python", "scripts/evaluate.py"]
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
+    volumes:
+      - ./artifacts:/app/artifacts
+      - ./data:/app/data:ro
+    profiles:
+      - evaluate
+
+  # ── Online API (long-running) ────────────────────────────────────────────
+  # Starts the FastAPI server on port 8000.
+  # Requires OPENAI_API_KEY to be set.
+  #
+  # Usage:
+  #   docker compose up api
+  #   curl -X POST http://localhost:8000/classify \
+  #        -H 'Content-Type: application/json' \
+  #        -d '{"description": "A meme token on Ethereum …"}'
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4o-mini}
+      N_WORKERS: ${N_WORKERS:-5}
+    volumes:
+      # Mount artifacts so few-shot examples written by evaluate are available.
+      - ./artifacts:/app/artifacts:ro
+    restart: unless-stopped
