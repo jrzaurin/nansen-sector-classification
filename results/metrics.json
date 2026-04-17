@@ -1,5 +1,5 @@
 {
-  "macro_f1": 0.560202589807853,
+  "macro_f1": 0.5596891534391534,
   "classification_report": {
     "Artificial Intelligence": {
       "precision": 0.6666666666666666,
@@ -26,9 +26,9 @@
       "support": 0.0
     },
     "DeFi Lending (Money Markets)": {
-      "precision": 0.2857142857142857,
+      "precision": 0.3076923076923077,
       "recall": 0.8,
-      "f1-score": 0.42105263157894735,
+      "f1-score": 0.4444444444444444,
       "support": 5.0
     },
     "DePIN": {
@@ -104,15 +104,15 @@
       "support": 1.0
     },
     "Restaking": {
-      "precision": 0.3333333333333333,
+      "precision": 0.5,
       "recall": 1.0,
-      "f1-score": 0.5,
+      "f1-score": 0.6666666666666666,
       "support": 1.0
     },
     "Scaling & Connectivity": {
-      "precision": 0.25,
+      "precision": 0.3333333333333333,
       "recall": 0.3333333333333333,
-      "f1-score": 0.2857142857142857,
+      "f1-score": 0.3333333333333333,
       "support": 3.0
     },
     "Social Fi": {
@@ -140,33 +140,33 @@
       "support": 4.0
     },
     "Yield Farming Protocols": {
-      "precision": 0.3333333333333333,
-      "recall": 1.0,
-      "f1-score": 0.5,
+      "precision": 0.16666666666666666,
+      "recall": 0.5,
+      "f1-score": 0.25,
       "support": 2.0
     },
     "micro avg": {
-      "precision": 0.48936170212765956,
-      "recall": 0.8070175438596491,
-      "f1-score": 0.609271523178808,
+      "precision": 0.4945054945054945,
+      "recall": 0.7894736842105263,
+      "f1-score": 0.6081081081081081,
       "support": 57.0
     },
     "macro avg": {
-      "precision": 0.5066468253968254,
-      "recall": 0.7252976190476189,
-      "f1-score": 0.560202589807853,
+      "precision": 0.5110347985347985,
+      "recall": 0.7044642857142857,
+      "f1-score": 0.5596891534391534,
       "support": 57.0
     },
     "weighted avg": {
-      "precision": 0.6253550543024227,
-      "recall": 0.8070175438596491,
-      "f1-score": 0.6711449676823639,
+      "precision": 0.6287449392712552,
+      "recall": 0.7894736842105263,
+      "f1-score": 0.669855193539404,
       "support": 57.0
     },
     "samples avg": {
-      "precision": 0.5367647058823529,
-      "recall": 0.844607843137255,
-      "f1-score": 0.6020541549953314,
+      "precision": 0.5411764705882353,
+      "recall": 0.8348039215686275,
+      "f1-score": 0.6049953314659197,
       "support": 57.0
     }
   }

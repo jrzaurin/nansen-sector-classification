@@ -1,32 +1,32 @@
 """Offline process: split → sample few-shots → save artifacts → classify → evaluate."""
 
-import asyncio
 import json
 import random
-from collections import defaultdict
-from pathlib import Path
+import asyncio
 from typing import Any, Optional
+from pathlib import Path
+from collections import defaultdict
 
-import pandas as pd
 import typer
+import pandas as pd
 
 from sector_classifier.config import (
-    ARTIFACTS_DIR,
+    TEST_SIZE,
     BATCH_SIZE,
-    DEFAULT_MODEL,
-    DEFAULT_N_WORKERS,
-    FEW_SHOT_EXAMPLES_PATH,
-    FEW_SHOT_FRACTION,
-    GROUND_TRUTH_PQ,
     RESULTS_DIR,
     SECTORS_YAML,
-    TEST_SIZE,
+    ARTIFACTS_DIR,
+    DEFAULT_MODEL,
+    GROUND_TRUTH_PQ,
+    DEFAULT_N_WORKERS,
+    FEW_SHOT_FRACTION,
+    FEW_SHOT_EXAMPLES_PATH,
 )
 from sector_classifier.data_models import ClassificationResult
 from sector_classifier.pipelines.classification_pipeline import ClassificationPipeline
-from sector_classifier.pipelines.pipeline_utils.data_splitters import split_data
 from sector_classifier.pipelines.pipeline_utils.model_eval import evaluate
 from sector_classifier.pipelines.pipeline_utils.valid_sectors import load_valid_sectors
+from sector_classifier.pipelines.pipeline_utils.data_splitters import split_data
 
 
 class OfflineProcess:

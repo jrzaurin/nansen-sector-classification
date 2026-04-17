@@ -25,13 +25,13 @@ import os
 from fastapi import FastAPI, HTTPException
 
 from sector_classifier.config import DEFAULT_MODEL, DEFAULT_N_WORKERS
+from sector_classifier.pipelines import OnlineProcess
 from sector_classifier.data_models import (
-    BatchClassifyRequest,
-    BatchClassifyResponse,
     ClassifyRequest,
     ClassifyResponse,
+    BatchClassifyRequest,
+    BatchClassifyResponse,
 )
-from sector_classifier.pipelines import OnlineProcess
 
 # ---------------------------------------------------------------------------
 # App & process initialisation

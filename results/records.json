@@ -98,8 +98,7 @@
     ],
     "pred_sectors": [
       "Stablecoin",
-      "Scaling & Connectivity",
-      "DeFi Lending (Money Markets)"
+      "Scaling & Connectivity"
     ]
   },
   {
@@ -110,12 +109,11 @@
       "Yield Farming Protocols"
     ],
     "pred_sectors": [
-      "Perps, Options and Derivatives",
       "Decentralised Exchanges",
+      "Perps, Options and Derivatives",
       "DeFi Lending (Money Markets)",
       "Scaling & Connectivity",
-      "Social Fi",
-      "Yield Farming Protocols"
+      "Social Fi"
     ]
   },
   {
@@ -126,8 +124,7 @@
     "pred_sectors": [
       "NFTs",
       "DeFi Lending (Money Markets)",
-      "LSTs",
-      "Restaking"
+      "LSTs"
     ]
   },
   {
@@ -158,8 +155,8 @@
     ],
     "pred_sectors": [
       "Stablecoin",
-      "Stablecoin Issuers",
-      "DeFi Lending (Money Markets)"
+      "DeFi Lending (Money Markets)",
+      "Yield Farming Protocols"
     ]
   },
   {
@@ -318,8 +315,7 @@
     ],
     "pred_sectors": [
       "DeFi Lending (Money Markets)",
-      "Yield Farming Protocols",
-      "Decentralised Exchanges"
+      "Yield Farming Protocols"
     ]
   },
   {
@@ -329,7 +325,8 @@
     ],
     "pred_sectors": [
       "GambleFi",
-      "Decentralised Exchanges"
+      "Decentralised Exchanges",
+      "Data source and Oracle"
     ]
   },
   {
@@ -341,7 +338,7 @@
       "BRC20s/Bitcoin Ecosystem",
       "DeFi Lending (Money Markets)",
       "Yield Farming Protocols",
-      "Scaling & Connectivity"
+      "Decentralised Exchanges"
     ]
   },
   {
