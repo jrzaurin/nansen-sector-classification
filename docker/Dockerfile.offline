@@ -1,0 +1,25 @@
+# Offline container — one-shot, exits after evaluation is complete.
+#
+# Responsibilities:
+#   1. Splits ground_truth.pq into train / test.
+#   2. Samples few-shot examples (uniform sector coverage) and writes
+#      them to artifacts/few_shot_examples.json.
+#   3. Classifies the test split with the LLM.
+#   4. Writes results/metrics.json and results/records.json.
+#
+# Volumes expected at runtime (via docker-compose):
+#   /app/data       <- ground_truth.pq + sectors.yaml  (read-only bind mount)
+#   /app/artifacts  <- few_shot_examples.json           (shared named volume)
+#   /app/results    <- metrics.json + records.json      (bind mount from host)
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY pyproject.toml .
+COPY sector_classifier/ sector_classifier/
+
+RUN pip install --no-cache-dir -e .
+
+ENV PYTHONUNBUFFERED=1
+
+CMD ["python", "sector_classifier/pipelines/offline_process.py"]

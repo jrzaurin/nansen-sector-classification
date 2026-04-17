@@ -1,5 +1,5 @@
 {
-  "macro_f1": 0.5596891534391534,
+  "macro_f1": 0.59065444359562,
   "classification_report": {
     "Artificial Intelligence": {
       "precision": 0.6666666666666666,
@@ -8,9 +8,9 @@
       "support": 2.0
     },
     "BRC20s/Bitcoin Ecosystem": {
-      "precision": 1.0,
+      "precision": 0.5,
       "recall": 1.0,
-      "f1-score": 1.0,
+      "f1-score": 0.6666666666666666,
       "support": 1.0
     },
     "Crypto Payments": {
@@ -26,9 +26,9 @@
       "support": 0.0
     },
     "DeFi Lending (Money Markets)": {
-      "precision": 0.3076923076923077,
+      "precision": 0.3333333333333333,
       "recall": 0.8,
-      "f1-score": 0.4444444444444444,
+      "f1-score": 0.47058823529411764,
       "support": 5.0
     },
     "DePIN": {
@@ -104,9 +104,9 @@
       "support": 1.0
     },
     "Restaking": {
-      "precision": 0.5,
+      "precision": 0.3333333333333333,
       "recall": 1.0,
-      "f1-score": 0.6666666666666666,
+      "f1-score": 0.5,
       "support": 1.0
     },
     "Scaling & Connectivity": {
@@ -140,9 +140,9 @@
       "support": 4.0
     },
     "Yield Farming Protocols": {
-      "precision": 0.16666666666666666,
+      "precision": 0.2,
       "recall": 0.5,
-      "f1-score": 0.25,
+      "f1-score": 0.2857142857142857,
       "support": 2.0
     },
     "micro avg": {
@@ -152,21 +152,21 @@
       "support": 57.0
     },
     "macro avg": {
-      "precision": 0.5110347985347985,
+      "precision": 0.48571428571428577,
       "recall": 0.7044642857142857,
-      "f1-score": 0.5596891534391534,
+      "f1-score": 0.5414332399626517,
       "support": 57.0
     },
     "weighted avg": {
-      "precision": 0.6287449392712552,
+      "precision": 0.62046783625731,
       "recall": 0.7894736842105263,
-      "f1-score": 0.669855193539404,
+      "f1-score": 0.6646297115337362,
       "support": 57.0
     },
     "samples avg": {
-      "precision": 0.5411764705882353,
+      "precision": 0.528921568627451,
       "recall": 0.8348039215686275,
-      "f1-score": 0.6049953314659197,
+      "f1-score": 0.6020541549953314,
       "support": 57.0
     }
   }
