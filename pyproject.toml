@@ -38,12 +38,18 @@ include = ["sector_classifier*"]
 
 [tool.black]
 line-length = 88
-target-version = ["py311"]
+target-version = ["py312"]
 
 [tool.isort]
 profile = "black"
 
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Add the project root to sys.path so `sector_classifier` is importable
+# without a prior `pip install -e .` in local runs.
+pythonpath = ["."]
+
 [tool.mypy]
-python_version = "3.11"
+python_version = "3.12"
 ignore_missing_imports = true
 plugins = ["pydantic.mypy"]
