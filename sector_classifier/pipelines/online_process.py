@@ -1,12 +1,12 @@
 import json
-from pathlib import Path
 from typing import Sequence
+from pathlib import Path
 
 from sector_classifier.config import (
+    SECTORS_YAML,
     DEFAULT_MODEL,
     DEFAULT_N_WORKERS,
     FEW_SHOT_EXAMPLES_PATH,
-    SECTORS_YAML,
 )
 from sector_classifier.data_models import ClassificationResult
 from sector_classifier.pipelines.classification_pipeline import ClassificationPipeline

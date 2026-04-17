@@ -1,4 +1,4 @@
-from sklearn.metrics import classification_report, f1_score
+from sklearn.metrics import f1_score, classification_report
 from sklearn.preprocessing import MultiLabelBinarizer
 
 
@@ -19,7 +19,12 @@ def evaluate(
     Y_true = mlb.fit_transform(y_true)
     Y_pred = mlb.transform(y_pred)
 
-    macro_f1 = float(f1_score(Y_true, Y_pred, average="macro", zero_division=0))
+    present = Y_true.any(axis=0)
+    macro_f1 = float(
+        f1_score(
+            Y_true[:, present], Y_pred[:, present], average="macro", zero_division=0
+        )
+    )
 
     report_dict: dict = classification_report(
         Y_true,

@@ -1,23 +1,23 @@
 """Sector classification pipeline — works for both online and offline use."""
 
-import asyncio
 import json
+import asyncio
+from typing import Any, Sequence, Coroutine
 from pathlib import Path
-from typing import Any, Coroutine, Sequence
 
 from tqdm import tqdm
 
-from sector_classifier.classifiers.openai_classifier import OpenAIClassifier
 from sector_classifier.config import (
     BATCH_SIZE,
+    SECTORS_YAML,
     DEFAULT_MODEL,
     DEFAULT_N_WORKERS,
     FEW_SHOT_EXAMPLES_PATH,
-    SECTORS_YAML,
 )
 from sector_classifier.data_models import ClassificationResult
+from sector_classifier.prompts.classify import build_user_prompt, build_system_prompt
+from sector_classifier.classifiers.openai_classifier import OpenAIClassifier
 from sector_classifier.pipelines.pipeline_utils.valid_sectors import load_valid_sectors
-from sector_classifier.prompts.classify import build_system_prompt, build_user_prompt
 
 
 class ClassificationPipeline:
