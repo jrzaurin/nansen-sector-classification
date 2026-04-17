@@ -1,0 +1,23 @@
+# Online API container — long-running FastAPI service.
+#
+# Reads artifacts/few_shot_examples.json produced by the offline container
+# and serves POST /classify and POST /classify/batch.
+#
+# Volumes expected at runtime (via docker-compose):
+#   /app/artifacts  <- few_shot_examples.json  (shared named volume, read-only)
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY pyproject.toml .
+COPY sector_classifier/ sector_classifier/
+COPY api.py .
+COPY data/ data/
+
+RUN pip install --no-cache-dir -e .
+
+ENV PYTHONUNBUFFERED=1
+
+EXPOSE 8000
+
+CMD ["uvicorn", "api:app", "--host", "0.0.0.0", "--port", "8000"]

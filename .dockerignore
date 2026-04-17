@@ -1,0 +1,27 @@
+.git/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+dist/
+build/
+
+# Runtime outputs — injected via volumes at runtime
+artifacts/
+results/
+
+# Tests not needed in any image
+tests/
+
+# Local secrets / editor / OS
+.env
+.DS_Store
+.idea/
+.vscode/
+
+# Docs and CI config not needed in the image
+*.md
+.github/
+docker-compose.yml

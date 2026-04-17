@@ -1,38 +1,52 @@
 services:
 
-  # ── Offline evaluation (one-shot, exits when done) ──────────────────────
-  # Runs the full offline pipeline:
-  #   • splits data, samples few-shot examples
-  #   • classifies the test set with the LLM
-  #   • prints macro F1 + classification report
-  #   • writes artifacts/few_shot_examples.json and artifacts/test_predictions.json
+  # ── Step 1: offline evaluation (one-shot) ──────────────────────────────────
+  # Splits data, samples few-shot examples, classifies the test split with the
+  # LLM, and writes evaluation artefacts.  Run this once before starting the
+  # API — or whenever the data or prompt changes.
   #
   # Usage:
-  #   docker compose run --rm evaluate
-  #   docker compose run --rm evaluate --model gpt-4o --n-workers 10
-  #   docker compose run --rm evaluate --no-few-shot   # zero-shot ablation
-  evaluate:
-    build: .
-    command: ["python", "scripts/evaluate.py"]
+  #   docker compose run --rm offline
+  #   docker compose run --rm offline --model gpt-4o --n-workers 10
+  #   docker compose run --rm offline --no-few-shot    # zero-shot ablation
+  #   docker compose run --rm offline --no-save-predictions
+  offline:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.offline
     environment:
       OPENAI_API_KEY: ${OPENAI_API_KEY}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4o-mini}
     volumes:
-      - ./artifacts:/app/artifacts
+      # Ground-truth data — read-only.
       - ./data:/app/data:ro
+      # few_shot_examples.json written here, read by the API container.
+      - artifacts_vol:/app/artifacts
+      # Evaluation outputs (metrics.json, records.json) visible on the host.
+      - ./results:/app/results
     profiles:
-      - evaluate
+      - offline
 
-  # ── Online API (long-running) ────────────────────────────────────────────
-  # Starts the FastAPI server on port 8000.
-  # Requires OPENAI_API_KEY to be set.
+  # ── Step 2: online API (long-running) ──────────────────────────────────────
+  # Serves the sector classifier via HTTP.  Requires the offline container to
+  # have run at least once so that artifacts_vol contains few_shot_examples.json.
   #
   # Usage:
   #   docker compose up api
+  #
+  #   # Single description
   #   curl -X POST http://localhost:8000/classify \
   #        -H 'Content-Type: application/json' \
-  #        -d '{"description": "A meme token on Ethereum …"}'
+  #        -d '{"description": "A meme token on Ethereum."}'
+  #
+  #   # Batch
+  #   curl -X POST http://localhost:8000/classify/batch \
+  #        -H 'Content-Type: application/json' \
+  #        -d '{"descriptions": ["desc A", "desc B"]}'
   api:
-    build: .
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.online
     ports:
       - "8000:8000"
     environment:
@@ -40,6 +54,10 @@ services:
       OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4o-mini}
       N_WORKERS: ${N_WORKERS:-5}
     volumes:
-      # Mount artifacts so few-shot examples written by evaluate are available.
-      - ./artifacts:/app/artifacts:ro
+      # Few-shot examples produced by the offline container — read-only.
+      - artifacts_vol:/app/artifacts:ro
     restart: unless-stopped
+
+volumes:
+  # Shared between offline (write) and api (read).
+  artifacts_vol:
